@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-10-22",
   "records": [
     {
       "id": "20260720-repayment-1000-01",
@@ -116,6 +116,13 @@
     {
       "id": "20260920-repayment-1000-01",
       "date": "2026-09-20",
+      "type": "repayment",
+      "amount": 1000,
+      "note": "微信还款"
+    },
+    {
+      "id": "20261021-repayment-1000-01",
+      "date": "2026-10-21",
       "type": "repayment",
       "amount": 1000,
       "note": "微信还款"
