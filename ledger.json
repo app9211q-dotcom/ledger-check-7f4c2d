@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-22",
+  "updatedAt": "2026-11-30",
   "records": [
     {
       "id": "20260720-repayment-1000-01",
@@ -126,6 +126,13 @@
       "type": "repayment",
       "amount": 1000,
       "note": "微信还款"
+    },
+    {
+      "id": "20261125-repayment-1000-01",
+      "date": "2026-11-25",
+      "type": "repayment",
+      "amount": 1000,
+      "note": "银行卡转账，交易时间 15:53:30"
     }
   ]
 }
